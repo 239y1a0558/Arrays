@@ -1,0 +1,273 @@
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int T = sc.nextInt();
+        
+        while (T-- > 0) {
+            int N = sc.nextInt();
+            
+            long product = 1;   // use long to avoid overflow
+            
+            for (int i = 0; i < N; i++) {
+                product *= sc.nextLong();
+            }
+            
+            System.out.println(product);
+        }
+    }
+}
+
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int T = sc.nextInt();
+        
+        while (T-- > 0) {
+            int N = sc.nextInt();
+            
+            if (N % 2 == 0 && N % 4 != 0) {
+                System.out.println(1);
+            } else {
+                System.out.println(0);
+            }
+        }
+    }
+}
+
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int T = sc.nextInt();
+        
+        while (T-- > 0) {
+            int n = sc.nextInt();
+            
+            int prev = sc.nextInt();
+            System.out.print(prev);
+            
+            for (int i = 1; i < n; i++) {
+                int curr = sc.nextInt();
+                
+                if (curr != prev) {
+                    System.out.print(" " + curr);
+                    prev = curr;
+                }
+            }
+            
+            System.out.println();
+        }
+    }
+}
+
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int T = sc.nextInt();
+        
+        while (T-- > 0) {
+            
+            int N = sc.nextInt();
+            long total = 0;
+            
+            // Initial weights sum
+            for (int i = 0; i < N; i++) {
+                total += sc.nextLong();
+            }
+            
+            int Q = sc.nextInt();
+            
+            while (Q-- > 0) {
+                int S = sc.nextInt();
+                int E = sc.nextInt();
+                long W = sc.nextLong();
+                
+                total += (long)(E - S + 1) * W;
+            }
+            
+            System.out.println(total);
+        }
+    }
+}
+
+
+
+import java.util.Scanner;
+import java.util.HashSet;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int T = sc.nextInt();
+        
+        while (T-- > 0) {
+            
+            int N = sc.nextInt();
+            HashSet<Integer> set = new HashSet<>();
+            
+            boolean found = false;
+            int target = 20 * 100;   // 2000
+            
+            for (int i = 0; i < N; i++) {
+                int price = sc.nextInt();
+                
+                if (set.contains(target - price)) {
+                    found = true;
+                }
+                
+                set.add(price);
+            }
+            
+            if (found) {
+                System.out.println("Accepted");
+            } else {
+                System.out.println("Rejected");
+            }
+        }
+    }
+}
+
+
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int T = sc.nextInt();
+        
+        while (T-- > 0) {
+            int L = sc.nextInt();
+            int R = sc.nextInt();
+            
+            int count = 0;
+            
+            for (int i = L; i <= R; i++) {
+                int lastDigit = i % 10;
+                
+                if (lastDigit == 2 || lastDigit == 3 || lastDigit == 9) {
+                    count++;
+                }
+            }
+            
+            System.out.println(count);
+        }
+    }
+}
+
+
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int T = sc.nextInt();
+        
+        while (T-- > 0) {
+            int N = sc.nextInt();
+            
+            long sum = 0;
+            
+            for (int i = 0; i < N; i++) {
+                sum += sc.nextLong();   // directly add
+            }
+            
+            System.out.println(sum);
+        }
+    }
+}
+
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int N = sc.nextInt();
+        long[] arr = new long[N];
+        
+        for (int i = 0; i < N; i++) {
+            arr[i] = sc.nextLong();
+        }
+        
+        for (int i = 0; i < N; i++) {
+            int count = 0;
+            
+            for (int j = 0; j < N; j++) {
+                if (arr[i] == arr[j]) {
+                    count++;
+                }
+            }
+            
+            if (count == 1) {
+                System.out.print(arr[i] + " ");
+            }
+        }
+    }
+}
+
+
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int N = sc.nextInt();
+        long sum = 0;
+        
+        for (int i = 0; i < N; i++) {
+            long num = sc.nextLong();
+            
+            if (num % 2 != 0) {
+                sum += num;
+            }
+        }
+        
+        System.out.println(sum);
+    }
+}
+
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int T = sc.nextInt();
+        
+        while (T-- > 0) {
+            int N = sc.nextInt();
+            long sum = 0;
+            
+            for (int i = 0; i < N; i++) {
+                sum += sc.nextLong();  // directly add each element
+            }
+            
+            System.out.println(sum);
+        }
+    }
+}
+
+
